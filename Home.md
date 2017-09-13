@@ -1,12 +1,12 @@
 Welcome to the Pill Dropper wiki!
 
-# Vision Statement
+## Vision Statement
 
 'Pill Dropper' is a Dr. Mario inspired puzzle game for singleplayers. It is written in HTML/JavaScript with use of the Pixi.js library. The player's task is to strategically clean the playing field from virus blocks by connecting them with equally colored pill blocks in rows of four.
 
 ---
 
-# Gameplay
+## Gameplay
 
 The gameplay of 'Pill Dropper' resembles that of Dr. Mario. The player has to strategically place blocks in a manner similar to Tetris, but with a few differences:
 
