@@ -11,7 +11,7 @@ Welcome to the Pill Dropper wiki!
 The gameplay of 'Pill Dropper' resembles that of Dr. Mario. The player has to strategically place blocks in a manner similar to Tetris, but with a few differences:
 
 * the board is initially filled with singular blocks (pests) that the player has to remove
-* the dropping blocks (pills) are always two by one block in size
+* the dropping blocks (pills) are always two by one blocks in size
 * all blocks are color coded and require equally colored blocks adjacent to them
 * only four blocks in a row are required
 * the blocks may connect horizontally *as well as vertically*
