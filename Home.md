@@ -21,8 +21,10 @@ The gameplay of 'Pill Dropper' resembles that of Dr. Mario. The player has to st
 
 **Analysis: Game Loops**
 
-1. The player rotates and moves the pill.
-2. The player positions the pill on the playing field.
-3. The player connects four or more blocks of a color.
-4. The player makes falling blocks connect for a combo.
-5. The player clears the board from the pests.
+The player...
+
+1. ... rotates and moves the pill.
+2. ... positions the pill on the board.
+3. ... connects four or more blocks of a color.
+4. ... makes falling blocks connect for a combo.
+5. ... clears the board from the pests.
