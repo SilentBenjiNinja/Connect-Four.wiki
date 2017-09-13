@@ -17,7 +17,7 @@ The gameplay of 'Pill Dropper' resembles that of Dr. Mario. The player has to st
 * the blocks may connect horizontally *as well as vertically*
 
 **Links:**
-- *Dr. Mario Online (GB Version)*: https://www.playr.org/play/dr._mario/157
+- *Dr. Mario Online (Gameboy Classic Version)*: https://www.playr.org/play/dr._mario/157
 
 **Analysis: Game Loops**
 
