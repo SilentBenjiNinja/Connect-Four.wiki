@@ -1,30 +1,12 @@
-Welcome to the Pill Dropper wiki!
+## Project description
 
-## Vision Statement
-
-'Pill Dropper' is a Dr. Mario inspired puzzle game for singleplayers. It is written in HTML/JavaScript with use of the Pixi.js library. The player's task is to strategically clean the board from pest blocks by connecting them with equally colored pill blocks in rows of four.
+This project is a remake of the original 'Connect Four' tabletop game for two players. It is written in HTML/JavaScript with use of the Pixi.js library. The players take turns in strategically dropping one chip at a time into one of the board slots in order to connect four of their color vertically, horizontally or diagonally.
 
 ---
 
-## Gameplay
+## Gameplay & Setup
 
-The gameplay of 'Pill Dropper' resembles that of Dr. Mario. The player has to strategically place blocks in a manner similar to Tetris, but with a few differences:
-
-* the board is initially filled with singular blocks (pests) that the player has to remove
-* the dropping blocks (pills) are always two by one blocks in size
-* all blocks are color coded and require equally colored blocks adjacent to them
-* only four blocks in a row are required
-* the blocks may connect horizontally *as well as vertically*
+The board has 42 fields, arranged in seven slots of six. When it's a players turn he drops a chip (of his color) into one of the slots, where it occupies the lowermost empty field permanently (until the match ends). The players take turns until four adjacent chips (of a color) connect in a straight line vertically, horizontally or diagonally, rendering this player the winner. When all fields of the board are occupied and no line of four has formed, the game ends in a draw.
 
 **Links:**
-- *Dr. Mario Online (Gameboy Classic Version)*: https://www.playr.org/play/dr._mario/157
-
-**Analysis: Game Loops**
-
-The player...
-
-1. ... rotates and moves the pill.
-2. ... positions the pill on the board.
-3. ... connects four or more blocks of a color.
-4. ... makes falling blocks connect for a combo.
-5. ... clears the board from the pests.
+*Play Connect Four online* - http://www.connectfour.org/free-connect-four.php
