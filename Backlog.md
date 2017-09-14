@@ -2,12 +2,9 @@
 
 **Goal Title** | **Description** | **Tasks**
 -|-|-
-Board | The playing field for the core game. It is visibly bordered from the background. The entry for the pills is two blocks wide and has no borders. | 
-Score Display | The score is displayed in the upper right corner of the screen. It is updated when the player scores. Combos and winning make it give off a visual effect. It has a frame around it. | 
-Dropping Pills | The pills that are dropping onto the board. They can be controlled by the player while they are not "manifested" to the board. One pill is dropping at a time. | 
-Manifested Pills | | 
-Pests | | 
-Next Pill Display | | 
-In Game Background | | 
-Menu | | 
-Pause Screen | | 
+Board | The playing field of the game. It has seven slots of six fields each. Every field can either be occupied by Player 1, by Player 2 or by neither. | 
+Dropping Chips | The chips are dropping into the slots with an animation. | 
+Current Slot Highlight | The slot that the player is about to drop his chip into is visibly marked | 
+Player Turn Display | The players always get to know whose turn it is. | 
+Menu | A simple menu with a start button, credits and some fancy visuals. | 
+Singleplayer Mode / AI | A separate game mode where singleplayers can test their luck against an AI. | 
