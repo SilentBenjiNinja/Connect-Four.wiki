@@ -3,8 +3,9 @@
 **Goal Title** | **Description** | **Tasks**
 -|-|-
 Board | The playing field of the game. It has seven slots of six fields each. Every field can either be occupied by Player 1, by Player 2 or by neither. | 
-Dropping Chips | The chips are dropping into the slots with an animation. | 
-Current Slot Highlight | The slot that the player is about to drop his chip into is visibly marked | 
+Dropping Chips | The chips are dropping into the slots with an animation and an effect when landing. | 
+Current Slot Highlight | The slot that the player is about to drop his chip into is visibly marked with an arrow and a highlight effect. A preview of where the chip will be landing is displayed. On no vacancy a slot will be greyed out and skipped upon keyboard selection. | 
 Player Turn Display | The players always get to know whose turn it is. | 
+Result Message | There is an effect that shows four chips of a kind connecting. The player who set the winning chip will be visually celebrated by the game. When the game ends in a tie, a corresponding message is displayed.
 Menu | A simple menu with a start button, credits and some fancy visuals. | 
 Singleplayer Mode / AI | A separate game mode where singleplayers can test their luck against an AI. | 
