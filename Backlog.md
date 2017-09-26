@@ -3,6 +3,7 @@
 **Goal Title** | **Description** | **Tasks**
 -|-|-
 Board | The playing field of the game. It has seven slots of six fields each. Every field can either be occupied by Player 1, by Player 2 or by neither. | 
+Player Input | The player can either click a slot or move the slot selection left and right with the arrow keys and drop chips with the enter key. While the mouse is inside of the canvas, it overrides keyboard input. | 
 Dropping Chips | The chips are dropping into the slots with an animation and an effect when landing. When the chosen slot has no vacant field, it tells the player to try again. | 
 Current Slot Highlight | The slot that the player is about to drop his chip into is visibly marked with an arrow and a highlight effect. A preview of where the chip will be landing is displayed. On no vacancy a slot will be greyed out and skipped upon keyboard selection. | 
 Player Turn Display | The players always get to know whose turn it is. When input is blocked, the display is not rendered. | 
