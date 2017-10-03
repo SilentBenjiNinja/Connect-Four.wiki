@@ -36,6 +36,6 @@ Result Message | There is an effect that shows four chips of a kind connecting. 
 -|-| **ResultMessage** (*Takes the winner index or 0 for tie and gives back the result message*)
 -|-| **GameEnd** (*Called when checkWin or checkTie is true, blocks further player input and triggers result message and player celebration*)
 Menu | A simple menu with a start button, credits and some fancy visuals. | **Buttons** (*Sprites for Start, How to Play, About, Credits*)
- | | **Background** (*Sprites for the background*)
- | | **MenuState** (*0 = Menu, 1 = Game, 2 = How to play, 3 = About, 4 = Credits*)
+-|-| **Background** (*Sprites for the background*)
+-|-| **MenuState** (*0 = Menu, 1 = Game, 2 = How to play, 3 = About, 4 = Credits*)
 Singleplayer Mode / AI | A separate game mode where singleplayers can test their luck against an AI. | -
