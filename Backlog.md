@@ -1,5 +1,3 @@
-# Backlog
-
 **Goal Title** | **Description** | **Tasks**
 -|-|-
 Board | The playing field of the game. It has seven slots of six fields each. Every field can either be occupied by Player 1, by Player 2 or by neither. | **ArrayFieldValues** (*Array with one element for each field on the board*)
