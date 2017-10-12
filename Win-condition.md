@@ -1,40 +1,60 @@
 ## The Code
 
-function checkWin(vX, vY) {
-var winCondFulfilled = false;
-var maxLength = 4;
-for (d = 0; d < 4; d += 1) {
- 
-}
-return winCondFulfilled;
-}
+`function checkWin(vX, vY) {`
 
-for d=0; d<4; d++
+`var winCondFulfilled = false;`
 
-switch(d)
-case(0) horiz dX = 1; dY = 0
-case(1) dgpls dX = 1; dY = 1
-case(2) dgmin dX = 1; dY = -1
-case(3) verti dX = 0; dY = 1
+`var maxLength = 4;`
 
-counter = 1;
-plus = true;
-minus = true;
+`for (d = 0; d < 4; d += 1) {`
 
-for i=1; i<maxLength; i++
-if plus
-if AFV[vX + i*dX][vY + i*dY] === playerTurn
-counter + 1;
-else
-plus = false;
-if minus
-if AFV[vX - i*dX][vY - i*dY] === playerTurn
-counter + 1;
-else
-minus = false;
-if counter >= maxLength
-winGame();
+`switch(d)`
 
+`case(0) horiz dX = 1; dY = 0`
+
+`case(1) dgpls dX = 1; dY = 1`
+
+`case(2) dgmin dX = 1; dY = -1`
+
+`case(3) verti dX = 0; dY = 1`
+
+`counter = 1;`
+
+`plus = true;`
+
+`minus = true;`
+
+`for i=1; i<maxLength; i++`
+
+`if plus`
+
+`if AFV[vX + i*dX][vY + i*dY] === playerTurn`
+
+`counter + 1;`
+
+`else`
+
+`plus = false;`
+
+`if minus`
+
+`if AFV[vX - i*dX][vY - i*dY] === playerTurn`
+
+`counter + 1;`
+
+`else`
+
+`minus = false;`
+
+`if counter >= maxLength`
+
+`}`
+
+`return winCondFulfilled;`
+
+`}`
+
+---
 
 ## // What it does
 
