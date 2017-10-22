@@ -9,13 +9,13 @@ Player Input | The player can click a slot with the mouse to drop a chip. | **Se
 -|-| **DropChip** (*Drops a chip into slot of index SelectionInput when the mouse is clicked while IsMouseInsideCanvas*) | Done
 Dropping Chips | The chips are dropping into the slots with an animation and an effect when landing. When the chosen slot has no vacant field, it tells the player to try again. | **Dropping Animation** (*Sprites for dropping chips in motion*) | Done
 -|-| **FallingLoop** (*Animation Loop for the dropping chips*) | Done
--|-| **UpdateArrayDelay** (*Waiting for animation before visually updating*) | 
--|-| **BlockPlayerInput** (*Disable player input while simulating, enable afterwards*) | 
+-|-| **UpdateArrayDelay** (*Waiting for animation before visually updating*) | Done
+-|-| **BlockPlayerInput** (*Disable player input while simulating, enable afterwards*) | Done
 -|-| **Landing Effect** (*Sprites for the landing effect*) | Done
 -|-| **LandingAnimation** (*Play landing effect when finished Falling Loop*) | Done
--|-| **Try Again Message** (*Sprite*) | 
+-|-| **Try Again Message** (*Sprite*) | Done
 -|-| **IsSlotOccupied** (*Returns true if ArraySlotVacancy returns 0 from the index parameter*) | Done
--|-| **TryAgainMessage** (*Trigger Try Again Message on attempting to drop a chip where IsSlotOccupied*) | 
+-|-| **TryAgainMessage** (*Trigger Try Again Message on attempting to drop a chip where IsSlotOccupied*) | Done
 Keyboard Input & Current Slot Feedback | The slot selection is visibly marked with an arrow. A preview of where the chip will be landing is displayed. The player can also move the slot selection to the left and the right with the arrow keys and drop chips with the enter key. While the mouse is inside of the canvas, it overrides keyboard input. On no vacancy a slot has no arrow when hovered over. This slot will also be skipped by keyboard selection. | **Selection Arrow** (*Sprite for the arrow above the selected slot*) | 
 -|-| **UpdateSelectionArrow** (*Updating the visual feedback of SelectionInput*) | 
 -|-| **Preview Chip** (*Sprite for the preview*) | Done
