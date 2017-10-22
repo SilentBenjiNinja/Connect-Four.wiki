@@ -16,17 +16,17 @@ Dropping Chips | The chips are dropping into the slots with an animation and an 
 -|-| **Try Again Message** (*Sprite*) | Done
 -|-| **IsSlotOccupied** (*Returns true if ArraySlotVacancy returns 0 from the index parameter*) | Done
 -|-| **TryAgainMessage** (*Trigger Try Again Message on attempting to drop a chip where IsSlotOccupied*) | Done
-Keyboard Input & Current Slot Feedback | The slot selection is visibly marked with an arrow. A preview of where the chip will be landing is displayed. The player can also move the slot selection to the left and the right with the arrow keys and drop chips with the enter key. While the mouse is inside of the canvas, it overrides keyboard input. On no vacancy a slot has no arrow when hovered over. This slot will also be skipped by keyboard selection. | **Selection Arrow** (*Sprite for the arrow above the selected slot*) | 
--|-| **UpdateSelectionArrow** (*Updating the visual feedback of SelectionInput*) | 
+Keyboard Input & Current Slot Feedback | The slot selection is visibly marked with an arrow. A preview of where the chip will be landing is displayed. The player can also move the slot selection to the left and the right with the arrow keys and drop chips with the enter key. While the mouse is inside of the canvas, it overrides keyboard input. On no vacancy a slot has no arrow when hovered over. This slot will also be skipped by keyboard selection. | **Selection Arrow** (*Sprite for the arrow above the selected slot*) | Done
+-|-| **UpdateSelectionArrow** (*Updating the visual feedback of SelectionInput*) | Done
 -|-| **Preview Chip** (*Sprite for the preview*) | Done
--|-| **UpdateChipPreview** (*Updating the visual feedback, rendering a chip at position SelectionInput for x and correspondingly ArraySlotVacancy-1 for y*) | 
--|-| **Input Effect** (*Sprites for the player input effect*) | 
+-|-| **UpdateChipPreview** (*Updating the visual feedback, rendering a chip at position SelectionInput for x and correspondingly ArraySlotVacancy-1 for y*) | Done
+-|-| **Input Effect** (*Sprites for the player input effect*) | Done
 -|-| **InputEffect** (*Trigger Input Effect when called in DropChip*) | 
 -|-| **KeyboardToSelection** (*Returning new slot index from left/right keyboard input while IsMouseInsideCanvas is false*) | 
 -|-| **DropChip+** (*DropChip can now also be triggered by the Enter key*) | 
 -|-| **MouseToSelection+** (*MouseToSelection can now also give back -1 if IsSlotOccupied*) | 
 Player Turns | Two players take turns. They always get to know whose turn it is by a turn display. When input is blocked, the display is not rendered. | **NextPlayersTurn** (*Setting the next player to take turns, according to the current player*) | Done
--|-| **Turn Display** (*Sprites for player turn messages*) | 
+-|-| **Turn Display** (*Sprites for player turn messages*) | Done
 -|-| **RenderTurnDisplay** (*Shows or hides turn display from BlockPlayerInput*)
 Result Message | There is an effect that shows four chips of a kind connecting. The player who set the winning chip will be visually celebrated by the game. When the game ends in a tie, a corresponding message is displayed. | **CheckWin** (*After player turns, check for win condition, return boolean*) | Done
 -|-| **CheckTie** (*If checkWin is false, check for each slot if occupied, return true if every slot is occupied*) | Done
