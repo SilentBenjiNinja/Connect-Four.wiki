@@ -32,8 +32,8 @@ Result Message | There is an effect that shows four chips of a kind connecting. 
 ||| **CheckTie** (*If checkWin is false, check for each slot if occupied, return true if every slot is occupied*) | Done
 ||| **Win Effect** (*Sprites for winning effect*) | 
 ||| **Winner Celebration** (*Sprites for winner celebration (fireworks?)*) | 
-||| **ResultMessage** (*Takes the winner index or 0 for tie and gives back the result message*) | 
-||| **GameEnd** (*Called when checkWin or checkTie is true, blocks further player input and triggers result message and player celebration*) | 
+||| **ResultMessage** (*Takes the winner index or 0 for tie and gives back the result message*) | Done
+||| **GameEnd** (*Called when checkWin or checkTie is true, blocks further player input and triggers result message and player celebration*) | Done
 Menu | A simple menu with a start button, credits and some fancy visuals. | **Buttons** (*Sprites for Start, How to Play, About, Credits*) | 
 ||| **Background** (*Sprites for the background*) | 
 ||| **MenuState** (*0 = Menu, 1 = Game, 2 = How to play, 3 = About, 4 = Credits*) | 
