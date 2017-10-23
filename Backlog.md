@@ -22,9 +22,9 @@ Keyboard Input & Current Slot Feedback | The slot selection is visibly marked wi
 ||| **UpdateChipPreview** (*Updating the visual feedback, rendering a chip at position SelectionInput for x and correspondingly ArraySlotVacancy-1 for y*) | Done
 ||| **Input Effect** (*Sprites for the player input effect*) | Done
 ||| **InputEffect** (*Trigger Input Effect when called in DropChip*) | 
-||| **KeyboardToSelection** (*Returning new slot index from left/right keyboard input while IsMouseInsideCanvas is false*) | 
-||| **DropChip+** (*DropChip can now also be triggered by the Enter key*) | 
-||| **MouseToSelection+** (*MouseToSelection can now also give back -1 if IsSlotOccupied*) | 
+||| **KeyboardToSelection** (*Returning new slot index from left/right keyboard input while IsMouseInsideCanvas is false*) | Done
+||| **DropChip+** (*DropChip can now also be triggered by the Enter key*) | Done
+||| **MouseToSelection+** (*MouseToSelection can now also give back -1 if IsSlotOccupied*) | Done
 Player Turns | Two players take turns. They always get to know whose turn it is by a turn display. When input is blocked, the display is not rendered. | **NextPlayersTurn** (*Setting the next player to take turns, according to the current player*) | Done
 ||| **Turn Display** (*Sprites for player turn messages*) | Done
 ||| **RenderTurnDisplay** (*Shows or hides turn display from BlockPlayerInput*) | Done
