@@ -21,7 +21,7 @@ Keyboard Input & Current Slot Feedback | The slot selection is visibly marked wi
 ||| **Preview Chip** (*Sprite for the preview*) | Done
 ||| **UpdateChipPreview** (*Updating the visual feedback, rendering a chip at position SelectionInput for x and correspondingly ArraySlotVacancy-1 for y*) | Done
 ||| **Input Effect** (*Sprites for the player input effect*) | Done
-||| **InputEffect** (*Trigger Input Effect when called in DropChip*) | 
+||| **InputEffect** (*Trigger Input Effect when called in DropChip*) | Done
 ||| **KeyboardToSelection** (*Returning new slot index from left/right keyboard input while IsMouseInsideCanvas is false*) | Done
 ||| **DropChip+** (*DropChip can now also be triggered by the Enter key*) | Done
 ||| **MouseToSelection+** (*MouseToSelection can now also give back -1 if IsSlotOccupied*) | Done
