@@ -30,8 +30,8 @@ Player Turns | Two players take turns. They always get to know whose turn it is 
 ||| **RenderTurnDisplay** (*Shows or hides turn display from BlockPlayerInput*) | Done
 Result Message | There is an effect that shows four chips of a kind connecting. The player who set the winning chip will be visually celebrated by the game. When the game ends in a tie, a corresponding message is displayed. | **CheckWin** (*After player turns, check for win condition, return boolean*) | Done
 ||| **CheckTie** (*If checkWin is false, check for each slot if occupied, return true if every slot is occupied*) | Done
-||| **Win Effect** (*Sprites for winning effect*) | 
-||| **Winner Celebration** (*Sprites for winner celebration (fireworks?)*) | 
+||| **Win Effect** (*Sprites for winning effect*) | Done
+||| **Winner Celebration** (*Sprites for winner celebration (fireworks?)*) | Done
 ||| **ResultMessage** (*Takes the winner index or 0 for tie and gives back the result message*) | Done
 ||| **GameEnd** (*Called when checkWin or checkTie is true, blocks further player input and triggers result message and player celebration*) | Done
 Menu | A simple menu with a start button, credits and some fancy visuals. | **Buttons** (*Sprites for Start, How to Play, About, Credits*) | 
