@@ -38,4 +38,4 @@ Result Message | There is an effect that shows four chips of a kind connecting. 
 Menu | A simple menu with a start button, credits and some fancy visuals. | **Buttons** (*Sprites for Start, How to Play, About, Credits*) | *low prio*
 ||| **Background** (*Sprites for the background*) | *low prio*
 ||| **MenuState** (*0 = Menu, 1 = Game, 2 = How to play, 3 = About, 4 = Credits*) | *low prio*
-Singleplayer Mode / AI | A separate game mode where singleplayers can test their luck against an AI. || *low prio*
+Singleplayer Mode (vs. AI) / Online Multiplayer | Separate game modes where singleplayers can test their luck against an AI or players around the world. || *low prio*
