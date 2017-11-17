@@ -35,6 +35,9 @@ Result Message | There is an effect that shows four chips of a kind connecting. 
 ||| **ResultMessage** (*Takes the winner index or 0 for tie and gives back the result message*) | Done
 ||| **Replay Button** (*Sprite for the replay button*) | Done
 ||| **GameEnd** (*Called when checkWin or checkTie is true, blocks further player input and triggers result message, replay button and player celebration*) | Done
+Modular Pattern / Typescript architecture | Rewriting the script for a modular architecture | Researching TypeScript, NPM & Node.js | **DOING**
+||| Mapping class structure | **PENDING**
+||| Implementation | **PENDING**
 Menu | A simple menu with a start button, credits and some fancy visuals. | **Buttons** (*Sprites for Start, How to Play, About, Credits*) | *low prio*
 ||| **Background** (*Sprites for the background*) | *low prio*
 ||| **MenuState** (*0 = Menu, 1 = Game, 2 = How to play, 3 = About, 4 = Credits*) | *low prio*
