@@ -28,13 +28,14 @@ Keyboard Input & Current Slot Feedback | The slot selection is visibly marked wi
 Player Turns | Two players take turns. They always get to know whose turn it is by a turn display. When input is blocked, the display is not rendered. | **NextPlayersTurn** (*Setting the next player to take turns, according to the current player*) | Done
 ||| **Turn Display** (*Sprites for player turn messages*) | Done
 ||| **RenderTurnDisplay** (*Shows or hides turn display from BlockPlayerInput*) | Done
-Result Message | There is an effect that shows four chips of a kind connecting. The player who set the winning chip will be visually celebrated by the game. When the game ends in a tie, a corresponding message is displayed. | **CheckWin** (*After player turns, check for win condition, return boolean*) | Done
+Result Message | There is an effect that shows four chips of a kind connecting. The player who set the winning chip will be visually celebrated by the game. When the game ends in a tie, a corresponding message is displayed. A replay button is offered. | **CheckWin** (*After player turns, check for win condition, return boolean*) | Done
 ||| **CheckTie** (*If checkWin is false, check for each slot if occupied, return true if every slot is occupied*) | Done
 ||| **Win Effect** (*Sprites for winning effect*) | Done
 ||| **Winner Celebration** (*Sprites for winner celebration (fireworks?)*) | Done
 ||| **ResultMessage** (*Takes the winner index or 0 for tie and gives back the result message*) | Done
-||| **GameEnd** (*Called when checkWin or checkTie is true, blocks further player input and triggers result message and player celebration*) | Done
-Menu | A simple menu with a start button, credits and some fancy visuals. | **Buttons** (*Sprites for Start, How to Play, About, Credits*) | 
-||| **Background** (*Sprites for the background*) | 
-||| **MenuState** (*0 = Menu, 1 = Game, 2 = How to play, 3 = About, 4 = Credits*) | 
-Singleplayer Mode / AI | A separate game mode where singleplayers can test their luck against an AI. || 
+||| **Replay Button** (*Sprite for the replay button*) | Done
+||| **GameEnd** (*Called when checkWin or checkTie is true, blocks further player input and triggers result message, replay button and player celebration*) | Done
+Menu | A simple menu with a start button, credits and some fancy visuals. | **Buttons** (*Sprites for Start, How to Play, About, Credits*) | *low prio*
+||| **Background** (*Sprites for the background*) | *low prio*
+||| **MenuState** (*0 = Menu, 1 = Game, 2 = How to play, 3 = About, 4 = Credits*) | *low prio*
+Singleplayer Mode / AI | A separate game mode where singleplayers can test their luck against an AI. || *low prio*
